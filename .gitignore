@@ -1,0 +1,46 @@
+# Unity .gitignore (Unity 2022.3 LTS)
+
+# Generierte Projektordner
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+[Mm]emoryCaptures/
+
+# IDE / Editor
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.sln
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.pidb.meta
+*.pdb.meta
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Unity-Artefakte
+*.apk
+*.aab
+*.unitypackage
+sysinfo.txt
+crashlytics-build.properties
+
+# Crash/Backup
+*.tmp
+*.bak
+*.orig
