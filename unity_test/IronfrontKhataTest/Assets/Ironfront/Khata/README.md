@@ -1,6 +1,6 @@
-# IronFront – Khata Testprojekt (Phase 13)
+# IronFront – Khata Testprojekt (Phase 14)
 
-Testprojekt für den Unity-Import von `SM_IF_Khata_Damaged_v8.fbx` (P13-Stand).
+Testprojekt für den Unity-Import von `SM_IF_Khata_Damaged_v9.fbx` (P14-Stand, geometrisch repariert).
 Erstellt am 2026-12-14 auf einem Headless-Linux-VPS **ohne Unity-Editor**.
 
 ## WICHTIG – ehrlicher Status
@@ -35,10 +35,11 @@ Alle „Unity-geprüften“ Aussagen in den Reports beziehen sich daher auf
    **Build Profiles → Android** + Profiler (Draw Calls, Tris, Texturspeicher).
 5. Falls die Front nicht bei -Z liegt: Modell in der Szene um 180° drehen (nicht im FBX ändern!).
 
-## Erwartungswerte (aus Blender/FBX-Analyse, P13)
-- 1 Mesh, **8.507 Dreiecke**, 7.465 Vertices, 1 UV-Layer (`UVMap`)
+## Erwartungswerte (aus Blender/FBX-Analyse, P14)
+- 1 Mesh, **8.507 Dreiecke**, 7.379 Vertices, 1 UV-Layer (`UVMap`)
 - Bounding Box: X 8,142 m × Y 9,145 m × Z 7,30 m, Basis bei Z = 0
-- Details siehe `BUILD_REPORT_P13.md` (Vorgänger: `BUILD_REPORT_PHASE8.md`)
+- Details siehe `BUILD_REPORT_P14.md` (Vorgänger: `BUILD_REPORT_P13.md`, `BUILD_REPORT_PHASE8.md`).
+Renderings: `P14_Renderings/`; Blender-Quelle: `Source/SM_IF_Khata_Damaged_v9.blend`
 - Origin (0,0,0), Scale 1, Rotation 0
 - 10 Material-Slots (alle mit derselben 2048²-Atlas-Albedo `T_B1_Albedo.png`)
 
